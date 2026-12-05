@@ -1,0 +1,17 @@
+[project]
+name = "cheats-among-us-2026"
+version = "0.3.0"
+description = "Sample preset printer for Among Us"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+cheats-among-us-2026 = "cheats_among_us_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-mbs4-dc487c
