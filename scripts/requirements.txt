@@ -1,0 +1,3 @@
+# runtime pins for cheats-among-us-2026 (mbs4-dc487c)
+tomli; python_version < '3.11'
+# page-mbs4-dc487c
