@@ -1,0 +1,8 @@
+# mbs4-dc487c
+*.gem
+*.egg-info/
+node_modules/
+tmp/
+*.log
+*.pyc
+# page-mbs4-dc487c
